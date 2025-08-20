@@ -1,5 +1,5 @@
 Package: nlraa
-Version: 1.9.7
+Version: 1.9.10
 Authors@R: c(person("Fernando", "Miguez", email = "femiguez@iastate.edu", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-4627-8329")),
              person("Caio", "dos Santos", role = c("ctb"), comment = "author of SSscard"), 
              person("José", "Pinheiro", role = c("ctb","cph"), comment = "author of nlme::nlsList, nlme::predict.gnls, nlme::predict.nlme"),
@@ -17,10 +17,11 @@ Suggests: bbmle, car, emmeans, ggplot2, lattice, minpack.lm, NISTnls,
         nlstools, nls2, parallel, rmarkdown, segmented
 LazyData: true
 LazyDataCompression: xz
-RoxygenNote: 7.2.3
+RoxygenNote: 7.3.2
 NeedsCompilation: no
-Packaged: 2023-12-18 17:18:51 UTC; fernandomiguez
-Author: Fernando Miguez [aut, cre] (<https://orcid.org/0000-0002-4627-8329>),
+Packaged: 2025-08-10 13:44:42 UTC; fernandomiguez
+Author: Fernando Miguez [aut, cre] (ORCID:
+    <https://orcid.org/0000-0002-4627-8329>),
   Caio dos Santos [ctb] (author of SSscard),
   José Pinheiro [ctb, cph] (author of nlme::nlsList, nlme::predict.gnls,
     nlme::predict.nlme),
@@ -29,4 +30,4 @@ Author: Fernando Miguez [aut, cre] (<https://orcid.org/0000-0002-4627-8329>),
   R-core [ctb, cph]
 Maintainer: Fernando Miguez <femiguez@iastate.edu>
 Repository: CRAN
-Date/Publication: 2023-12-19 05:50:02 UTC
+Date/Publication: 2025-08-20 05:00:42 UTC

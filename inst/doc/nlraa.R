@@ -46,13 +46,13 @@ ggplot(data = maizeleafext, aes(x = temp, y = rate)) +
   xlab("Temperature (C)") +
   ylab("Leaf Extension Rate (relative)")
 
-## ---- eval = FALSE------------------------------------------------------------
-#  ## Error in nls(y ~ SSratio(x, a, b, c, d), data = dat) :
-#  ##  step factor 0.000488281 reduced below 'minFactor' of 0.000976562
+## ----eval = FALSE-------------------------------------------------------------
+# ## Error in nls(y ~ SSratio(x, a, b, c, d), data = dat) :
+# ##  step factor 0.000488281 reduced below 'minFactor' of 0.000976562
 
-## ---- eval = FALSE------------------------------------------------------------
-#  ## Error in qr.default(.swts * gr) :
-#  ##  NA/NaN/Inf in foreign function call (arg 1)
+## ----eval = FALSE-------------------------------------------------------------
+# ## Error in qr.default(.swts * gr) :
+# ##  NA/NaN/Inf in foreign function call (arg 1)
 
 ## ----barleyG------------------------------------------------------------------
 library(nlme)
